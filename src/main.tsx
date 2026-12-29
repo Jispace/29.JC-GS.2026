@@ -3,9 +3,11 @@ import './index.css';
 import App from './App.tsx';
 import {mountWorkflow3DLoader} from './loader/Workflow3DLoader.ts';
 import {initGlassModalEnhancer} from './ui/glassModalEnhancer.ts';
+import {initGlass3dPopup} from './ui/glass3dPopup.ts';
 
 mountWorkflow3DLoader();
 initGlassModalEnhancer();
+initGlass3dPopup();
 
 import {
   renderCategoryPieChart,
